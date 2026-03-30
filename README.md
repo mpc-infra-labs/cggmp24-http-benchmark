@@ -135,9 +135,9 @@ Direct takeaway from measured data:
 - Pre-generating/reusing primes removes a large startup bottleneck and makes scaling trends clearer.
 - With prime cost amortized, `aux` and `presign` become the main optimization targets (including commitment-related work in presign).
 
-## 🖥️ Benchmark Environment (This Laptop)
+## 🖥️ Benchmark Environment
 
-The provided benchmark snapshots in this repo were run on the author’s current machine:
+The provided benchmark snapshots in this repo were run on the local machine:
 
 - **Host OS**: macOS 14.3 (Build 23D56)
 - **Kernel**: Darwin 23.3.0 (arm64)
