@@ -1,0 +1,6 @@
+[Aux] Loading pregenerated primes from primes_p0.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 0/3 Started (Threshold t=2) ===
+[DKG] Starting Key Generation...
+[Net] Party 0 received 2 messages
+Poll error: error sending request for url (http://127.0.0.1:3000/bench-n3-20260121_211942-dkg/msg/0): error trying to connect: tcp connect error: Connection refused (os error 61)

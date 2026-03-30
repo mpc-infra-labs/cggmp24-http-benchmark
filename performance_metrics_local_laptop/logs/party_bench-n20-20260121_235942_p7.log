@@ -1,0 +1,112 @@
+[Aux] Loading pregenerated primes from primes_p7.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 7/20 Started (Threshold t=11) ===
+[DKG] Starting Key Generation...
+[Net] Party 7 received 9 messages
+[Net] Party 7 received 7 messages
+[Net] Party 7 received 9 messages
+[Net] Party 7 received 19 messages
+[Net] Party 7 received 15 messages
+[Net] Party 7 received 5 messages
+[Net] Party 7 received 13 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 3 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 3 messages
+[Net] Party 7 received 4 messages
+[Net] Party 7 received 5 messages
+[DKG] Completed in 120.19ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 3 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 14 messages
+[Net] Party 7 received 16 messages
+[Net] Party 7 received 12 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Aux] Completed in 712.03s!
+[Sign] Starting Signing session with signers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 2 messages
+[Net] Party 7 received 1 messages
+[Net] Party 7 received 1 messages
+[Sign] Pre-signing completed in 60.41s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 7 received 9 messages
+[Net] Party 7 received 2 messages
+[Sign] Completed in 6.18ms!

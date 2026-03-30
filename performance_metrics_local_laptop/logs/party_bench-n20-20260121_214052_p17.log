@@ -1,0 +1,59 @@
+[Aux] Loading pregenerated primes from primes_p17.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 17/20 Started (Threshold t=11) ===
+[DKG] Starting Key Generation...
+[Net] Party 17 received 15 messages
+[Net] Party 17 received 13 messages
+[Net] Party 17 received 22 messages
+[Net] Party 17 received 10 messages
+[Net] Party 17 received 2 messages
+[Net] Party 17 received 6 messages
+[Net] Party 17 received 2 messages
+[Net] Party 17 received 5 messages
+[Net] Party 17 received 6 messages
+[Net] Party 17 received 2 messages
+[Net] Party 17 received 4 messages
+[Net] Party 17 received 3 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 7 messages
+[Net] Party 17 received 1 messages
+[DKG] Completed in 123.57ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 2 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 2 messages
+[Net] Party 17 received 2 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 3 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 3 messages
+[Net] Party 17 received 14 messages
+[Net] Party 17 received 4 messages
+[Net] Party 17 received 6 messages
+[Net] Party 17 received 7 messages
+[Net] Party 17 received 10 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Net] Party 17 received 1 messages
+[Aux] Completed in 616.97s!
+[Sign] Not a signer, exiting.

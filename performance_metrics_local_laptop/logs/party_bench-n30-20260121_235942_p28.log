@@ -1,0 +1,79 @@
+[Aux] Loading pregenerated primes from primes_p28.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 28/30 Started (Threshold t=16) ===
+[DKG] Starting Key Generation...
+[Net] Party 28 received 27 messages
+[Net] Party 28 received 8 messages
+[Net] Party 28 received 27 messages
+[Net] Party 28 received 22 messages
+[Net] Party 28 received 6 messages
+[Net] Party 28 received 25 messages
+[Net] Party 28 received 4 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 4 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 5 messages
+[Net] Party 28 received 13 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[DKG] Completed in 361.17ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 34 messages
+[Net] Party 28 received 15 messages
+[Net] Party 28 received 6 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 2 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Net] Party 28 received 1 messages
+[Aux] Completed in 1658.62s!
+[Sign] Not a signer, exiting.

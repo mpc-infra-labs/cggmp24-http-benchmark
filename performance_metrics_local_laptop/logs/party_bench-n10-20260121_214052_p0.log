@@ -1,0 +1,74 @@
+[Aux] Loading pregenerated primes from primes_p0.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 0/10 Started (Threshold t=6) ===
+[DKG] Starting Key Generation...
+[Net] Party 0 received 5 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 5 messages
+[Net] Party 0 received 11 messages
+[Net] Party 0 received 10 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 3 messages
+[DKG] Completed in 90.14ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 6 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 6 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Aux] Completed in 145.56s!
+[Sign] Starting Signing session with signers: [0, 1, 2, 3, 4, 5]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 2 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Sign] Pre-signing completed in 12.42s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 3 messages
+[Sign] Completed in 15.64ms!
+
+[Signed Tx Candidate (v=22310257)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d71a05b8387e38f7c49c1f38155135b82d6c857e10c6ff6df5e67e1edd4b88ef3c391a024942a34248f1402bcd7840359f9f34c89c46283b03f022a61f56852eae691d3
+
+[Signed Tx Candidate (v=22310258)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d72a05b8387e38f7c49c1f38155135b82d6c857e10c6ff6df5e67e1edd4b88ef3c391a024942a34248f1402bcd7840359f9f34c89c46283b03f022a61f56852eae691d3
+
+Copy one of the above hex strings and broadcast it via https://sepolia.etherscan.io/pushTx

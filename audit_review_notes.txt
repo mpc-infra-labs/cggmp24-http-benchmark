@@ -1,0 +1,19 @@
+“In general, we found the implementation tandard and we found very few
+issues. We believe that all the identifiebe easily addressed. Moreover, we
+did not find evidence of any hidden backdnt in the code.”
+
+
+Hash-collision ambiguity risk: when protocol messages are mapped into hashes, insufficient input separation can make different semantic contexts produce the same byte stream. This may enable replay or forgery-style attacks in specific protocol steps.
+
+Example: `hash(A, B[], Nonce)` does not encode `B` with explicit array boundaries.
+Vulnerable scenario: if `A=12` and `B=345`, naive concatenation gives `12345`.
+An attacker could reshape inputs to `A=123` and `B=45`, still producing `12345`.
+Although semantics changed, the hash input bytes remain identical, which can mislead verifiers.
+
+Recommended fix:
+Use length-prefix encoding. Do not concatenate raw fields directly; encode `length || data` for each field.
+
+Incorrect: `12 || 345 -> 12345`
+Correct: `2 | 12 | 3 | 345` (length=2 for `12`, length=3 for `345`)
+This removes byte-boundary ambiguity and prevents field-shifting attacks.
+

@@ -1,0 +1,65 @@
+[Aux] Loading pregenerated primes from primes_p1.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 1/10 Started (Threshold t=6) ===
+[DKG] Starting Key Generation...
+[Net] Party 1 received 15 messages
+[Net] Party 1 received 5 messages
+[Net] Party 1 received 4 messages
+[Net] Party 1 received 6 messages
+[Net] Party 1 received 6 messages
+[Net] Party 1 received 9 messages
+[DKG] Completed in 45.08ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 4 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 3 messages
+[Net] Party 1 received 4 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Aux] Completed in 146.49s!
+[Sign] Starting Signing session with signers: [0, 1, 2, 3, 4, 5]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 2 messages
+[Net] Party 1 received 1 messages
+[Net] Party 1 received 1 messages
+[Sign] Pre-signing completed in 13.19s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 1 received 4 messages
+[Net] Party 1 received 1 messages
+[Sign] Completed in 15.45ms!

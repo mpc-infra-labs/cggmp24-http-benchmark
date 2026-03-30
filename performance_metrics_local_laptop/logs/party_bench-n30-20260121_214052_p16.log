@@ -1,0 +1,86 @@
+[Aux] Loading pregenerated primes from primes_p16.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 16/30 Started (Threshold t=16) ===
+[DKG] Starting Key Generation...
+[Net] Party 16 received 24 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 3 messages
+[Net] Party 16 received 9 messages
+[Net] Party 16 received 25 messages
+[Net] Party 16 received 16 messages
+[Net] Party 16 received 4 messages
+[Net] Party 16 received 7 messages
+[Net] Party 16 received 4 messages
+[Net] Party 16 received 4 messages
+[Net] Party 16 received 4 messages
+[Net] Party 16 received 8 messages
+[Net] Party 16 received 3 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 4 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 4 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 9 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 11 messages
+[DKG] Completed in 383.08ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 4 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 2 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 22 messages
+[Net] Party 16 received 9 messages
+[Net] Party 16 received 10 messages
+[Net] Party 16 received 19 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Net] Party 16 received 1 messages
+[Aux] Completed in 1587.34s!
+[Sign] Not a signer, exiting.

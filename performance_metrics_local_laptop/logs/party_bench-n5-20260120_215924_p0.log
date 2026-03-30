@@ -1,0 +1,44 @@
+[Aux] Loading pregenerated primes from primes_p0.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 0/5 Started (Threshold t=3) ===
+[DKG] Starting Key Generation...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 10 messages
+[Net] Party 0 received 4 messages
+[DKG] Completed in 35.72ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 5 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Aux] Completed in 54.83s!
+[Sign] Starting Signing session with signers: [0, 1, 2]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 2 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Sign] Pre-signing completed in 5.34s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Sign] Completed in 2.41ms!
+
+[Signed Tx Candidate (v=22310257)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d71a0e7d2270c6b25d2ed746c2782ea10608203595477f26ca2e6c6c6430e9a11ef6ea0733c05711a008d2851962c3aefe5551ccb4b6422793c50a3913fcb31dcfeedb6
+
+[Signed Tx Candidate (v=22310258)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d72a0e7d2270c6b25d2ed746c2782ea10608203595477f26ca2e6c6c6430e9a11ef6ea0733c05711a008d2851962c3aefe5551ccb4b6422793c50a3913fcb31dcfeedb6
+
+Copy one of the above hex strings and broadcast it via https://sepolia.etherscan.io/pushTx

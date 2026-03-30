@@ -1,0 +1,34 @@
+[Aux] Loading pregenerated primes from primes_p0.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 0/3 Started (Threshold t=2) ===
+[DKG] Starting Key Generation...
+[Net] Party 0 received 2 messages
+[Net] Party 0 received 2 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 2 messages
+[DKG] Completed in 24.96ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Aux] Completed in 19.76s!
+[Sign] Starting Signing session with signers: [0, 1]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Sign] Pre-signing completed in 1.64s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 0 received 1 messages
+[Sign] Completed in 747.54µs!
+
+[Signed Tx Candidate (v=22310257)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d71a09b80bc3b1cbb5337c23d73c4e6cfc7f82d73cf322f5571264cf7f2d8c7b1121da07564aaf447e5109c5cce9e26acb585f19dce09a5c4672aaaaea60d07e11f3aa2
+
+[Signed Tx Candidate (v=22310258)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d72a09b80bc3b1cbb5337c23d73c4e6cfc7f82d73cf322f5571264cf7f2d8c7b1121da07564aaf447e5109c5cce9e26acb585f19dce09a5c4672aaaaea60d07e11f3aa2
+
+Copy one of the above hex strings and broadcast it via https://sepolia.etherscan.io/pushTx

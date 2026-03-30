@@ -1,0 +1,17 @@
+[Aux] Loading pregenerated primes from primes_p2.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 2/3 Started (Threshold t=2) ===
+[DKG] Starting Key Generation...
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 2 messages
+[DKG] Completed in 26.01ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Aux] Completed in 19.75s!
+[Sign] Not a signer, exiting.

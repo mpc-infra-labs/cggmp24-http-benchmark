@@ -1,0 +1,7 @@
+The program crashed even at n=3 when primes were generated in parallel.
+Prime generation (`PregeneratedPrimes::generate`) is a highly CPU-intensive task.
+
+`benchmark.sh` launched 3 processes at the same time.
+That means all 3 processes competed for CPU cores simultaneously to run big-number arithmetic.
+From the CSV: Party 0 took ~80s for prime generation, while Party 1 took ~185s.
+This large gap indicates severe scheduling pressure and very slow process response.

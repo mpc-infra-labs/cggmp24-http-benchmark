@@ -1,0 +1,34 @@
+[Aux] Loading pregenerated primes from primes_p9.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 9/10 Started (Threshold t=6) ===
+[DKG] Starting Key Generation...
+[Net] Party 9 received 9 messages
+[Net] Party 9 received 5 messages
+[Net] Party 9 received 13 messages
+[Net] Party 9 received 9 messages
+[Net] Party 9 received 9 messages
+[DKG] Completed in 43.72ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 2 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 2 messages
+[Net] Party 9 received 2 messages
+[Net] Party 9 received 4 messages
+[Net] Party 9 received 2 messages
+[Net] Party 9 received 3 messages
+[Net] Party 9 received 5 messages
+[Net] Party 9 received 3 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Net] Party 9 received 1 messages
+[Aux] Completed in 147.26s!
+[Sign] Not a signer, exiting.

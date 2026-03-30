@@ -1,0 +1,37 @@
+[Aux] Loading pregenerated primes from primes_p8.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 8/10 Started (Threshold t=6) ===
+[DKG] Starting Key Generation...
+[Net] Party 8 received 8 messages
+[Net] Party 8 received 8 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 6 messages
+[Net] Party 8 received 12 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 3 messages
+[Net] Party 8 received 1 messages
+[DKG] Completed in 42.31ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 3 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 11 messages
+[Net] Party 8 received 3 messages
+[Net] Party 8 received 5 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 2 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 1 messages
+[Net] Party 8 received 1 messages
+[Aux] Completed in 137.31s!
+[Sign] Not a signer, exiting.

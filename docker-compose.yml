@@ -1,0 +1,50 @@
+services:
+  # ===========================
+  # Relay Server
+  # ===========================
+  server:
+    image: cggmp24
+    build: .
+    container_name: mpc-server
+    ports:
+      - "3000:3000"
+    command: ["server"]
+    # 'server' maps to the mode parameter in entrypoint.sh
+
+  # ===========================
+  # Party Nodes (3-node example)
+  # ===========================
+
+  ## CLI example: SERVER_URL=http://192.168.1.10:3000 docker compose up party-0
+
+  party-0:
+    image: cggmp24
+    build: .
+    depends_on:
+      - server
+    working_dir: /data
+    volumes:
+      - .:/data  # Mount project directory for primes and logs
+    # Startup command: party mode + CLI args
+    # Note: --server http://server:3000 uses Docker internal DNS
+    command: ["party", "--party-id", "0", "--n", "3", "--t", "2", "--server", "${SERVER_URL:-http://server:3000}", "--run-id", "compose-run"]
+
+  party-1:
+    image: cggmp24
+    build: .
+    depends_on:
+      - server
+    working_dir: /data
+    volumes:
+      - .:/data
+    command: ["party", "--party-id", "1", "--n", "3", "--t", "2", "--server", "${SERVER_URL:-http://server:3000}", "--run-id", "compose-run"]
+
+  party-2:
+    image: cggmp24
+    build: .
+    depends_on:
+      - server
+    working_dir: /data
+    volumes:
+      - .:/data
+    command: ["party", "--party-id", "2", "--n", "3", "--t", "2", "--server", "${SERVER_URL:-http://server:3000}", "--run-id", "compose-run"]

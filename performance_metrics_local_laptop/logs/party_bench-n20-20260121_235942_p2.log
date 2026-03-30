@@ -1,0 +1,108 @@
+[Aux] Loading pregenerated primes from primes_p2.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 2/20 Started (Threshold t=11) ===
+[DKG] Starting Key Generation...
+[Net] Party 2 received 3 messages
+[Net] Party 2 received 15 messages
+[Net] Party 2 received 10 messages
+[Net] Party 2 received 22 messages
+[Net] Party 2 received 24 messages
+[Net] Party 2 received 5 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 3 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 5 messages
+[DKG] Completed in 135.06ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 13 messages
+[Net] Party 2 received 13 messages
+[Net] Party 2 received 12 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Aux] Completed in 714.00s!
+[Sign] Starting Signing session with signers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 2 received 6 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Sign] Pre-signing completed in 58.42s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 2 messages
+[Sign] Completed in 28.45ms!

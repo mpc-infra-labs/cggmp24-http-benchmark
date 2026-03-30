@@ -1,0 +1,114 @@
+[Aux] Loading pregenerated primes from primes_p4.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 4/20 Started (Threshold t=11) ===
+[DKG] Starting Key Generation...
+[Net] Party 4 received 3 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 10 messages
+[Net] Party 4 received 11 messages
+[Net] Party 4 received 16 messages
+[Net] Party 4 received 18 messages
+[Net] Party 4 received 12 messages
+[Net] Party 4 received 7 messages
+[Net] Party 4 received 7 messages
+[Net] Party 4 received 4 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 7 messages
+[Net] Party 4 received 1 messages
+[DKG] Completed in 149.71ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 3 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 3 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 4 messages
+[Net] Party 4 received 6 messages
+[Net] Party 4 received 4 messages
+[Net] Party 4 received 3 messages
+[Net] Party 4 received 5 messages
+[Net] Party 4 received 15 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Aux] Completed in 617.82s!
+[Sign] Starting Signing session with signers: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 2 messages
+[Net] Party 4 received 1 messages
+[Sign] Pre-signing completed in 58.64s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 4 received 9 messages
+[Net] Party 4 received 1 messages
+[Net] Party 4 received 1 messages
+[Sign] Completed in 8.91ms!

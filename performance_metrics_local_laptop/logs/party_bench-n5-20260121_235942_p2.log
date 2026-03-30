@@ -1,0 +1,43 @@
+[Aux] Loading pregenerated primes from primes_p2.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 2/5 Started (Threshold t=3) ===
+[DKG] Starting Key Generation...
+[Net] Party 2 received 3 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 10 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 3 messages
+[DKG] Completed in 42.73ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 5 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 4 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Aux] Completed in 41.88s!
+[Sign] Starting Signing session with signers: [0, 1, 2]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 2 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Net] Party 2 received 1 messages
+[Sign] Pre-signing completed in 3.85s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 2 received 2 messages
+[Sign] Completed in 769.13µs!
+[Net] Party 2 received 1 messages

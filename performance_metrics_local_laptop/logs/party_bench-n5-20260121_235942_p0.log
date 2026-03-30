@@ -1,0 +1,51 @@
+[Aux] Loading pregenerated primes from primes_p0.json...
+[Aux] Primes generated in 0.00ns!
+=== Party 0/5 Started (Threshold t=3) ===
+[DKG] Starting Key Generation...
+[Net] Party 0 received 8 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 3 messages
+[Net] Party 0 received 6 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 2 messages
+[DKG] Completed in 38.82ms!
+[Aux] Starting Aux Info Generation (this may take a while)...
+[Net] Party 0 received 2 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 2 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 4 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Aux] Completed in 41.79s!
+[Sign] Starting Signing session with signers: [0, 1, 2]
+[Sign] Phase 1: Starting Pre-signing...
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Net] Party 0 received 1 messages
+[Sign] Pre-signing completed in 3.94s!
+[Sign] Phase 2: Starting Final Signing...
+[Net] Party 0 received 3 messages
+[Sign] Completed in 11.79ms!
+
+[Signed Tx Candidate (v=22310257)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d71a04caa1cbee30cf5652e6419ed09e0a373a2e56869b31ebd08b2cd6991c0725b19a004a07fbbeb8c26222fee43b7072b736bf63c300f11df6072f8174bddaf7c8602
+
+[Signed Tx Candidate (v=22310258)] 0xf86e808502540be40082520894945ffa853f241ee857353cf4ffce0c338377e5d3865af3107a4000808401546d72a04caa1cbee30cf5652e6419ed09e0a373a2e56869b31ebd08b2cd6991c0725b19a004a07fbbeb8c26222fee43b7072b736bf63c300f11df6072f8174bddaf7c8602
+
+Copy one of the above hex strings and broadcast it via https://sepolia.etherscan.io/pushTx
